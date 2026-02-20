@@ -1,0 +1,156 @@
+*
+{
+    box-sizing: border-box;
+    margin: 0px;
+}
+
+body
+{
+    padding: 5px;
+    background-color: #F0EEF1;
+}
+
+.container
+{
+    display: grid;
+    grid-template-rows: 100px 1fr;
+    justify-content: center;
+    gap: 10px;
+}
+
+.library-controls-container
+{
+    border: 2px solid black;    
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.library-controls-container > button
+{
+    padding: 5px;
+}
+
+.library-container
+{
+    min-width: 500px;
+    max-width: 1000px;
+    border: 2px solid black;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 20px;
+    gap: 25px;
+}
+
+.book-card
+{
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 2px 3px 4px rgba(0,0,0,0.3), -2px -3px -4px rgba(0,0,0,0.3);
+    height: 300px;
+    display: grid;
+    grid-template-rows: 1fr 28px;
+    padding: 10px;
+}
+
+.book-info-container > *
+{
+    margin-bottom: 6px;
+}
+
+#title
+{
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.author-container, .pages-container
+{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.change-read-status-btn
+{
+    padding: 2px 6px;
+}
+
+.book-controls-container
+{
+    display: flex;
+    gap: 10px;
+}
+
+.book-controls-container button:first-child
+{
+    margin-left: auto;
+}
+
+.modal-container
+{
+    display: flex;
+}
+
+.add-book-dialogue
+{
+    position: fixed;
+    top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    height: 275px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.add-book-dialogue > div:first-child
+{
+    display: flex;
+    justify-content: end;
+}
+
+.add-book-dialogue:not([open]) {
+    display: none;
+}
+
+#book-form
+{
+    gap: 10px;
+}
+
+.form-row
+{
+    display: grid;
+    grid-template-columns: 50px 180px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+
+#read-status[value="not-started"]
+{
+    background-color: #247BF7;
+    color: green;
+}
+
+#read-status[value="in-progress"]
+{
+    background-color: #f8d86e;
+}
+
+#read-status[value="finished"]
+{
+    background-color: #49966B;
+}
+
+.add-book-btn
+{
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+

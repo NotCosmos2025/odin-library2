@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <dialog class="add-book-dialogue">
+        <div>
+            <button class="close-dialogue-btn">x</button>
+        </div>
+
+        <form action="/" id="book-form">
+            <div class="form-row">
+                <label for="bookTitle">Title</label>
+                <input type="text" id="bookTitle" name="bookTitle">
+            </div>
+            <div class="form-row">
+                <label for="bookAuthor">Author</label>
+                <input type="text" id="bookAuthor" name="bookAuthor">
+            </div>
+            <div class="form-row">
+                <label for="bookYearWritten">Year</label>
+                <input type="number" id="bookYearWritten" name="bookYearWritten">
+            </div>
+            <div class="form-row">
+                <label for="bookPages">Pages</label>
+                <input type="text" id="bookPages" name="bookPages">
+            </div>
+            <div class="form-row">
+                <label for="read-status">Read Status</label>
+                <select id="read-status" class="set-read-status">
+                    <option value="not-started" default>not started</option>
+                    <option value="in-progress">in progress</option>
+                    <option value="finished">finished</option>
+                </select>
+            </div>
+
+        </form>
+
+        <button type="submit" class="add-book-btn" form="book-form">add book</button>
+    </dialog>
+
+    <div class="container">
+        <div class="library-controls-container">
+            <button class="new-book-btn">new book</button>
+        </div>
+        <div class="library-container">
+
+        </div>
+    </div>
+</body>
+</html>
