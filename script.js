@@ -1,13 +1,17 @@
 const library = [];
 
-function Book(id, title, author, pages, readStatus, year)
+class Book
 {
-    this.id = id;
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.readStatus = readStatus;
-    this.year = year;
+    constructor (id, title, author, pages, readStatus, year)
+    {
+        this.id = id;
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.readStatus = readStatus;
+        this.year = year;
+    }
+    
 }
 
 //
